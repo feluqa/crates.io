@@ -19,6 +19,10 @@ foundation, establishes Feluqa's public dependency boundary, and exposes the
 upstream framework API and feature flags. Laravel retains its upstream
 authorship and license.
 
+Feluqa's broader ecosystem includes a deterministic mathematical engine and
+other specialised software components, maintained in private repositories.
+These components are not distributed through this public crate.
+
 ## Application dependency
 
 ```toml
