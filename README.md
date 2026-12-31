@@ -1,5 +1,10 @@
 # Feluqa
 
+> [!IMPORTANT]
+> Feluqa's broader ecosystem includes a deterministic mathematical engine and
+> other specialised software components, maintained in private repositories.
+> These components are not distributed through this public crate.
+
 Feluqa is a modular enterprise resource planning (ERP) platform designed to
 bring business operations, information and workflows into a coherent system.
 Its purpose is to help organizations manage their work through consistent,
@@ -18,10 +23,6 @@ package integrates Laravel for Rust 0.7.0 as one component of the technical
 foundation, establishes Feluqa's public dependency boundary, and exposes the
 upstream framework API and feature flags. Laravel retains its upstream
 authorship and license.
-
-Feluqa's broader ecosystem includes a deterministic mathematical engine and
-other specialised software components, maintained in private repositories.
-These components are not distributed through this public crate.
 
 ## Application dependency
 
