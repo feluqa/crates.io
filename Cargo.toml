@@ -1,0 +1,35 @@
+[package]
+name = "feluqa"
+version = "0.1.1"
+edition = "2024"
+rust-version = "1.99"
+description = "Feluqa: a modular enterprise resource planning (ERP) platform built on a Rust foundation."
+readme = "README.md"
+license = "EPL-2.0"
+publish = ["crates-io"]
+include = ["src/**", "tests/**", "README.md", "LICENSE", "Cargo.toml"]
+
+[dependencies]
+laravel = { package = "laravel-rust", version = "=0.7.0", default-features = false }
+
+[features]
+default = ["inertia", "minijinja"]
+ai = ["laravel/ai"]
+database = ["laravel/database"]
+database-mysql = ["laravel/database-mysql"]
+database-postgres = ["laravel/database-postgres"]
+database-sqlite = ["laravel/database-sqlite"]
+inertia = ["laravel/inertia"]
+minijinja = ["laravel/minijinja"]
+opentelemetry = ["laravel/opentelemetry"]
+redis = ["laravel/redis"]
+reverb = ["laravel/reverb"]
+s3 = ["laravel/s3"]
+search = ["laravel/search"]
+ses = ["laravel/ses"]
+sqs = ["laravel/sqs"]
+
+[lints.rust]
+missing_docs = "warn"
+unused_imports = "warn"
+unused_extern_crates = "warn"
